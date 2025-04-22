@@ -1,11 +1,11 @@
 # Expense Tracker Wiki
 
-Welcome to the **Expense Tracker** wiki — your go-to manual for everything under the hood. This project doesn’t just track expenses; it rebels against chaos and puts your financial life back in check with clean, modular Python code and a slick Streamlit interface.
+Welcome to the **Expense Tracker** wiki — your go-to manual for everything under the hood. This project doesn’t just track expenses; it prevents against financial doom and puts your financial life back in check with clean, modular, and uniquely written Python code and a slick Streamlit user interface.
 
 ---
 
 ## Overview
-**Expense Tracker** is a personal finance app built by students, for students (and anyone else tired of wondering where their money went). The design is intentional: simple inputs, real-time analysis, and a no-fluff backend. All data stays local by default — because privacy shouldn’t be a premium feature.
+**Expense Tracker** is a personal finance app built by students, for students (and anyone else tired of wondering where their money went). The design is intentional: simple inputs, real-time analysis, and a killer backend. All data stays local by default — because privacy shouldn’t be a premium feature.
 
 ---
 
@@ -31,7 +31,7 @@ Expense-Tracker/
 ## How to Run
 ```bash
 # 1. Clone the repo
-git clone https://github.com/your-username/Expense-Tracker.git
+git clone https://github.com/Contractor-x/Expense-Tracker.git
 cd Expense-Tracker
 
 # 2. Install requirements
@@ -44,12 +44,12 @@ streamlit run app.py
 ---
 
 ## Philosophy: Fintech for the People
-We’re anti-bloat. This app is minimal by design. It’s built on:
+We’re anti-bloat focused. This app is minimal by design. It’s built on:
 - **Transparency** (open-source code, visible data files)
 - **Control** (no APIs unless *you* plug them in)
 - **Performance** (lightweight dependencies)
 
-Every feature is engineered with purpose. If it doesn’t serve the user, it doesn’t ship.
+Every feature is engineered with purpose. If it doesn’t serve the user, it doesn’t sell.
 
 ---
 
@@ -58,7 +58,7 @@ Every feature is engineered with purpose. If it doesn’t serve the user, it doe
 - Filter transactions by date, category, and tags
 - Visualize cash flow with charts (Pie, Bar, Line)
 - Summarized monthly reports with reactivity
-- Zero cloud dependency (unless extended by user)
+- Zero cloud dependency (unless extended by user's request)
 
 ---
 
@@ -69,7 +69,7 @@ We move like a startup and document like a dev team. You’re welcome to contrib
 3. Build it
 4. PR it
 
-Issues and feature requests are handled weekly. Join the mission.
+Issues and feature requests are handled weekly. Join the mission and see the vision.
 
 ---
 
