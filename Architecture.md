@@ -1,7 +1,7 @@
 
 <h2>Architecture</h2>
 
-<p> The architecture of <strong>Expense Tracker</strong> is designed to be clean, modular, and student-developer friendly. This is how all the moving parts sync up.</p>
+<p> The architecture of <strong>Expense Tracker</strong> is designed to be clean, modular, and student-developer friendly. This is how all the moving parts sync all up.</p>
 <!--
 <hr>
 <h3>🔁 High-Level Flow</h3>
