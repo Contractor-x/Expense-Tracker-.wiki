@@ -1,16 +1,15 @@
 <h2> Contributing Guide</h2>
 
-<p>Welcome! Whether you're a Python pro or just getting started with Streamlit, your input is valuable. Here’s how to get involved and contribute effectively to the <strong>Expense Tracker</strong> project.</p>
+<p>Welcome! Here’s how to get involved and contribute effectively to the <strong>Expense Tracker</strong> project.</p>
 <hr>
 <h3> Contribution Structure</h3>
 <p>We encourage contributions in the following areas:</p>
 
 Area | Contribution Ideas
 -- | --
-Backend | New filters, improved data storage, optimization
-Frontend | UI polish, better chart UX, responsiveness
+Backend | New filters, improved data storage options, optimization
+Frontend | UI polish, better chart UX, faster responsiveness
 Data Science | Budget prediction, smart categorization algorithms
-Technical Writing | Updating docs, writing usage guides, simplifying README
 DevOps | Deployment setup, Docker support, CI/CD integrations
 
 
@@ -86,5 +85,5 @@ git push origin your-feature-name
 <p>Your PR will be reviewed within 48–72 hours by maintainers. Feedback might be provided for improvements before merging.</p>
 <hr>
 <h3>🙌 First Time Contributors</h3>
-<p>We love helping newcomers or experienced Programmers! Look out for issues labeled <code>good first issue</code> or <code>help wanted</code> on our GitHub issues tab.</p>
+<p>We love helping newcomers, students or experienced Programmers! Look out for issues labeled <code>good first issue</code> or <code>help wanted</code> on our GitHub issues tab.</p>
 </body></html>
